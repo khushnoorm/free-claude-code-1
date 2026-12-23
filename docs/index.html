@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Claude Code — 61 AI Providers, 11 Coding Agents, One Local Proxy</title>
+  <meta name="description" content="Independent open-source local proxy connecting Claude Code, Codex, Cline, Aider, OpenCode, and 6 more coding agents to 61 AI providers with fallback and token savings.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Free Claude Code home">
+        <img src="assets/free-claude-code-wordmark-dark.svg" alt="Free Claude Code" class="logo-dark">
+        <img src="assets/free-claude-code-wordmark-light.svg" alt="Free Claude Code" class="logo-light">
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#quick-start">Quick Start</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#providers">Providers</a>
+        <a href="#architecture">How It Works</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <span class="theme-icon-dark">☀️</span>
+          <span class="theme-icon-light">🌙</span>
+        </button>
+        <a class="btn btn-outline btn-sm" href="https://github.com/khushnoorm/free-claude-code-1" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="badge-row">
+          <span class="pill">Open Source · AGPL v3</span>
+          <span class="pill">Python 3.14 + uv</span>
+          <span class="pill">61 Providers · 11 Agents</span>
+        </div>
+        <h1>One Local Proxy for Every AI Coding Agent</h1>
+        <p class="hero-subtitle">
+          Run Claude Code, Codex, Cline, Aider, OpenCode, Pi, Hermes, and more with 61 ToS-friendly free, paid, subscription, and local models — with automatic fallback and up to 90% lower token usage.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#quick-start">Get Started</a>
+          <a class="btn btn-outline" href="#providers">Browse Providers</a>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">61</div>
+            <div class="stat-label">ToS-Friendly Providers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">1.3B+</div>
+            <div class="stat-label">Free Tokens / Month</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">11</div>
+            <div class="stat-label">Supported Coding Agents</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">90%</div>
+            <div class="stat-label">Max Token Savings (RTK + Headroom)</div>
+          </div>
+        </div>
+        <div class="hero-preview">
+          <img src="assets/pic.png" alt="Claude Code running with Free Claude Code" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>What You Get</h2>
+          <p>Everything stays local, transparent, and under your control.</p>
+        </div>
+        <div class="features-grid">
+          <article class="card">
+            <div class="card-icon">🔌</div>
+            <h3>61 AI Providers</h3>
+            <p>Connect NVIDIA NIM, OpenRouter, Groq, Gemini, DeepSeek, OpenAI, Anthropic, Ollama, LM Studio, and custom OpenAI-compatible endpoints from one searchable Admin UI.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🤖</div>
+            <h3>11 Coding Agents</h3>
+            <p>Use one model catalog across Claude Code, Codex, Pi, OpenCode, Cline, Hermes, DeepSeek Harness, Grok Build, Muse Code, Aider, and VS Code Chat.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔁</div>
+            <h3>Automatic Fallback</h3>
+            <p>Keep coding through provider outages or rate limits. After retries are exhausted, FCC switches to your next configured fallback model automatically.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📉</div>
+            <h3>Up to 90% Token Savings</h3>
+            <p>Optional RTK filters noisy command output and Headroom compresses tool results, while 5 built-in optimizations skip unnecessary provider calls.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Browser Code Sessions</h3>
+            <p>Pick a local folder and run native Codex sessions in your browser with real-time and background support — switch models mid-session.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎙️</div>
+            <h3>Multi-Device &amp; Voice</h3>
+            <p>Work from terminal, VS Code, JetBrains, Discord, or Telegram, and send voice notes transcribed with local Whisper or NVIDIA NIM.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quick-start" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quick Start</h2>
+          <p>Install FCC on your machine in under a minute, start the server, and launch your coding agent.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Install FCC</h3>
+            <div class="tabs" data-tab-group="install">
+              <button class="tab active" type="button" data-tab="unix">macOS / Linux</button>
+              <button class="tab" type="button" data-tab="win">Windows PowerShell</button>
+            </div>
+            <div class="tab-panel active" data-panel-group="install" data-panel="unix">
+              <div class="code-block">
+                <pre><code>curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh</code></pre>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+            </div>
+            <div class="tab-panel" data-panel-group="install" data-panel="win">
+              <div class="code-block">
+                <pre><code>&amp; ([scriptblock]::Create((irm "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1")))</code></pre>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Start the Server</h3>
+            <p class="step-desc">On Linux, run the server in a terminal. On Windows/macOS, open <strong>Free Claude Code</strong> from your desktop or tray icon.</p>
+            <div class="code-block">
+              <pre><code>fcc-server</code></pre>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Add a Provider Key</h3>
+            <p class="step-desc">Open the Admin UI URL shown in the terminal log (default <code>http://127.0.0.1:8082/admin</code>), go to <strong>Providers</strong>, add a free key (e.g. NVIDIA NIM), select a model, and click <strong>Apply</strong>.</p>
+            <div class="inline-links">
+              <a href="https://build.nvidia.com/settings/api-keys" target="_blank" rel="noopener noreferrer">Get NVIDIA NIM Key →</a>
+              <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer">Get OpenRouter Key →</a>
+            </div>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3>Launch Your Agent</h3>
+            <p class="step-desc">Open a new terminal and run any installed coding agent through FCC:</p>
+            <div class="code-block">
+              <pre><code>fcc-claude
+fcc-codex
+fcc-aider
+fcc-cline
+fcc-opencode</code></pre>
+              <button class="copy-btn" type="button">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="showcase" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Inside FCC</h2>
+          <p>Admin UI, native model picker, and browser-based Codex sessions.</p>
+        </div>
+        <div class="tabs center" data-tab-group="showcase">
+          <button class="tab active" type="button" data-tab="admin">Admin UI</button>
+          <button class="tab" type="button" data-tab="browser">Browser Session</button>
+          <button class="tab" type="button" data-tab="picker">Model Picker</button>
+        </div>
+        <div class="showcase-frame">
+          <div class="tab-panel active" data-panel-group="showcase" data-panel="admin">
+            <img src="assets/admin-page.png" alt="Free Claude Code Admin UI" loading="lazy">
+            <p class="caption">Configure providers, ordered API keys, fallback chains, and model routing from one local UI.</p>
+          </div>
+          <div class="tab-panel" data-panel-group="showcase" data-panel="browser">
+            <img src="assets/browser-code-session.png" alt="Native Codex browser session in FCC" loading="lazy">
+            <p class="caption">Run native Codex sessions in your browser and freely switch providers or models in the same session.</p>
+          </div>
+          <div class="tab-panel" data-panel-group="showcase" data-panel="picker">
+            <img src="assets/cc-model-picker.png" alt="Claude Code model picker showing FCC models" loading="lazy">
+            <p class="caption">Select FCC models directly inside Claude Code's native <code>/model</code> picker.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="providers" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Supported Providers</h2>
+          <p>Filter popular free, cloud, subscription, and local providers.</p>
+        </div>
+        <div class="filter-bar">
+          <input id="provider-search" type="search" placeholder="Search providers or models (e.g. nvidia, groq, ollama)..." aria-label="Search providers">
+          <div class="filter-pills">
+            <button class="pill-btn active" type="button" data-filter="all">All</button>
+            <button class="pill-btn" type="button" data-filter="free">Free Tier</button>
+            <button class="pill-btn" type="button" data-filter="local">Local</button>
+            <button class="pill-btn" type="button" data-filter="cloud">Cloud / Paid</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Type</th>
+                <th>Admin Setting</th>
+                <th>Example Model</th>
+              </tr>
+            </thead>
+            <tbody id="provider-tbody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Free-tier availability and limits are controlled by each provider and may change.</p>
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>How It Works</h2>
+          <p>FCC sits locally between your coding agents and your chosen AI providers.</p>
+        </div>
+        <div class="diagram-wrap">
+          <img src="assets/how-it-works.svg" alt="Free Claude Code architecture diagram" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Free Claude Code</strong>
+        <p class="muted">Independent open-source project under AGPL v3. Not affiliated with or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/khushnoorm/free-claude-code-1" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://github.com/khushnoorm/free-claude-code-1/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        <a href="https://github.com/khushnoorm/free-claude-code-1/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">AGPL v3 License</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
